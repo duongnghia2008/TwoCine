@@ -17,6 +17,6 @@
     "prisma": "^6.2.1"
   },
   "dependencies": {
-    "@prisma/client": "^6.2.1"
+    "@prisma/client": "^7.8.0"
   }
 }
